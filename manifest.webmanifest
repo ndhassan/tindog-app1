@@ -1,0 +1,10 @@
+{
+  "name": "TinDog",
+  "short_name": "TinDog",
+  "description": "Meet new and interesting dogs nearby.",
+  "start_url": "app.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff4c68",
+  "icons": [{ "src": "images/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,242 +1,149 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>TinDog</title>
-  <!-- font awsome -->
-  <script src="https://kit.fontawesome.com/37c308f3d3.js" crossorigin="anonymous"></script>
-  <!-- google fonts  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TinDog | Meet new and interesting dogs nearby</title>
+  <meta name="description" content="TinDog matches your dog with nearby dogs by size, energy and play style, then helps you plan the first meeting.">
+  <meta property="og:title" content="TinDog">
+  <meta property="og:description" content="Meet new and interesting dogs nearby.">
+  <meta name="theme-color" content="#ff4c68">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Ubuntu&display=swap" rel="stylesheet">
-
-
-  <!-- css style cheet -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Ubuntu:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <!-- bootsrap scripts -->
-  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
-
 </head>
-
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <section id="title">
-    <div class="container-fluid">
-      <!-- Nav Bar -->
-
-      <nav class="navbar  navbar-expand-lg navbar-dark">
-        <a class="navbar-brand" href="">Tindog</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav ml-auto">
-            <li class="nav-item">
-              <a class="nav-link" href="#footer">Contact</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#pricing">Pricing</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#cta">Download</a>
-            </li>
-          </ul>
-        </div>
-      </nav>
-
-
-      <!-- Title -->
-
-      <div class="row">
-        <div class="col-lg-6">
-          <h1 class="first-h1">Meet new and interesting dogs nearby.</h1>
-
-          <div class="buttons">
-            <button type="button" class="Download-button btn btn-dark btn-lg"><i class="fa-brands fa-apple"></i> Download</button>
-            <button type="button" class="Download-button btn btn-outline-light btn-lg"><i class="fa-brands fa-google-play"></i> Download</button>
-
-
-          </div>
-
-        </div>
-
-
-        <div class="col-lg-6 " >
-          <img class="iphone-img"src="images/iphone6.png" alt="iphone-mockup">
-        </div>
+  <header class="hero">
+    <nav class="nav wrap" aria-label="Main">
+      <a class="brand" href="index.html">TinDog</a>
+      <a class="nav-link" href="#match">How it works</a>
+      <a class="nav-link" href="#pricing">Pricing</a>
+      <a class="nav-link" href="#faq">FAQ</a>
+      <a class="btn btn-ink nav-cta" href="app.html">Open the app</a>
+    </nav>
+    <div class="hero-copy wrap">
+      <h1>Meet new and interesting dogs nearby.</h1>
+      <div>
+        <p>TinDog matches your dog by size, energy and play style, then helps you plan the first meeting.</p>
+        <a class="btn btn-ink btn-big" href="app.html">Create your dog's profile</a>
+        <p class="small">Free plan. No card, no download.</p>
       </div>
     </div>
+    <div class="pack" id="pack" aria-hidden="true"></div>
+  </header>
 
-  </section>
-
-
-  <!-- Features -->
-
-  <section id="features">
-    <div class = " row ">
-
-          <div class="features-div col-lg">
-            <i class="icon fa-solid fa-circle-check fa-4x"></i>
-            <h3>Easy to use.</h3>
-            <p>So easy to use, even your dog could do it.</p>
-          </div>
-
-          <div class="features-div col-lg">
-            <i class="icon fa-solid fa-bullseye fa-4x "></i>
-            <h3>Elite Clientele</h3>
-            <p>We have all the dogs, the greatest dogs.</p>
-          </div>
-
-          <div class="features-div col-lg" >
-            <i class="icon fa-solid fa-heart fa-4x"></i>
-            <h3>Guaranteed to work.</h3>
-            <p>Find the love of your dog's life or your money back.</p>
-          </div>
-    </div>
-  </section>
-
-
-  <!-- Testimonials -->
-
-  <section id="testimonials">
-
-    <div id="carouselExampleControls" class="carousel slide" data-ride="carousel">
-  <div class="carousel-inner">
-
-    <div class="carousel-item active">
-      <h2>I no longer have to sniff other dogs for love. I've found the hottest Corgi on TinDog. Woof.</h2>
-      <img class="test-img"src="images/dog-img.jpg" alt="dog-profile">
-      <em>Pebbles, New York</em>
-    </div>
-
-    <div class="carousel-item">
-
-      <h2 class="testimonial-text">My dog used to be so lonely, but with TinDog's help, they've found the love of their life. I think.</h2>
-     <img class="test-img" src="images/lady-img.jpg" alt="lady-profile">
-     <em>Beverly, Illinois</em>
-    </div>
-
-  </div>
-  <a class="carousel-control-prev" href="#carouselExampleControls" role="button" data-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="sr-only">Previous</span>
-  </a>
-  <a class="carousel-control-next" href="#carouselExampleControls" role="button" data-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="sr-only">Next</span>
-  </a>
-</div>
-  </section>
-
-
-  <!-- Press -->
-
-  <section id="press">
-    <img class="img" src="images/techcrunch.png" alt="tc-logo">
-    <img class="img" src="images/tnw.png" alt="tnw-logo">
-    <img class="img" src="images/bizinsider.png" alt="biz-insider-logo">
-    <img class="img" src="images/mashable.png" alt="mashable-logo">
-
-  </section>
-
-
-  <!-- Pricing -->
-
-  <section id="pricing">
-
-    <h2>A Plan for Every Dog's Needs</h2>
-    <p>Simple and affordable price plans for your and your dog.</p>
-
-    <div class="row">
-      <div class="pricing-column col-lg-4 col-md-6">
-        <div class="card" style="width: 18rem;">
-
-      <div class=" card-body ">
-        <h3>Chihuahua</h3>
-        <h2>Free</h2>
-        <p>5 Matches Per Day</p>
-        <p>10 Messages Per Day</p>
-        <p>Unlimited App Usage</p>
-        <button class="btn btn-lg btn-block btn-outline-dark" type="button">Sign Up</button>
-
+  <main id="main">
+    <section class="match wrap" id="match">
+      <div>
+        <h2>A good match is more than a cute face</h2>
+        <p>Every dog gets a score out of 100, and you always see why. Describe your dog and watch the order change.</p>
+        <form id="try">
+          <fieldset><legend>Size</legend><div class="seg" id="try-size"></div></fieldset>
+          <fieldset><legend>Energy</legend><div class="seg" id="try-energy"></div></fieldset>
+          <fieldset><legend>Loves</legend><div class="seg" id="try-play"></div></fieldset>
+        </form>
       </div>
-    </div>
+      <div>
+        <ol class="ranks" id="ranks" aria-live="polite"></ol>
+        <p class="small">Sample dogs. Scores use the same rules as the app.</p>
       </div>
-      <div class="pricing-column col-lg-4 col-md-6">
-        <div class="card" style="width: 18rem;">
+    </section>
 
-          <div class="card-body ">
-            <h3>Labrador</h3>
-            <h2>$49 / mo</h2>
-            <p>Unlimited Matches</p>
-            <p>Unlimited Messages</p>
-            <p>Unlimited App Usage</p>
-            <button class="btn btn-lg btn-block btn-dark"type="button">Sign Up</button>
+    <section class="features">
+      <div class="wrap trio">
+        <article>
+          <div class="scene bubbles" aria-hidden="true"><p>Is Ziggy good with puppies?</p><p class="mine">Very. He brings them sticks.</p></div>
+          <h3>Easy to use.</h3>
+          <p>So easy to use, even your dog could do it. Swipe, match, and start talking.</p>
+        </article>
+        <article>
+          <div class="scene ticket" aria-hidden="true"><b>Sat</b><div><strong>Ball time with Biscuit</strong><span>10:00, north gate</span></div></div>
+          <h3>From match to park.</h3>
+          <p>Suggest a time and place inside the chat, then add it to your own calendar.</p>
+        </article>
+        <article>
+          <div class="scene duo" id="duo" aria-hidden="true"></div>
+          <h3>Elite clientele.</h3>
+          <p>We have all the dogs, the greatest dogs. Filter by size, energy and distance to find yours.</p>
+        </article>
+      </div>
+    </section>
 
-          </div>
+    <section class="voices">
+      <div class="wrap">
+        <figure>
+          <blockquote>I no longer have to sniff other dogs for love. I've found the hottest Corgi on TinDog. Woof.</blockquote>
+          <figcaption><img src="images/dog-img.jpg" alt="" width="64" height="64" loading="lazy">Pebbles, New York</figcaption>
+        </figure>
+        <figure>
+          <blockquote>My dog used to be so lonely, but with TinDog's help, they've found the love of their life. I think.</blockquote>
+          <figcaption><img src="images/lady-img.jpg" alt="" width="64" height="64" loading="lazy">Beverly, Illinois</figcaption>
+        </figure>
+        <div class="press">
+          <img src="images/techcrunch.png" alt="TechCrunch" loading="lazy">
+          <img src="images/tnw.png" alt="The Next Web" loading="lazy">
+          <img src="images/bizinsider.png" alt="Business Insider" loading="lazy">
+          <img src="images/mashable.png" alt="Mashable" loading="lazy">
         </div>
       </div>
+    </section>
 
-      <div class="pricing-column cl-lg-4 ">
-        <div class="card" style="width: 18rem;">
-
-          <div class="card-body ">
-            <h3>Mastiff</h3>
-            <h2>$99 / mo</h2>
-            <p>Pirority Listing</p>
-            <p>Unlimited Matches</p>
-            <p>Unlimited Messages</p>
-            <p>Unlimited App Usage</p>
-            <button class="btn btn-lg btn-block btn-dark"type="button">Sign Up</button>
-
-          </div>
-        </div>
-
-
-          </div>
-
+    <section class="pricing wrap" id="pricing">
+      <h2>A plan for every dog's needs</h2>
+      <p>Simple and affordable price plans for you and your dog.</p>
+      <div class="trio plans">
+        <article>
+          <div class="plan-dog" data-dog="otto"></div>
+          <h3>Chihuahua</h3>
+          <p class="price">Free</p>
+          <ul><li>5 matches per day</li><li>10 messages per day</li><li>Unlimited app usage</li></ul>
+          <a class="btn btn-line" href="app.html?plan=chihuahua">Start free</a>
+        </article>
+        <article class="best">
+          <div class="plan-dog" data-dog="bruno"></div>
+          <h3>Labrador</h3>
+          <p class="price">$49 <span>per month</span></p>
+          <ul><li>Unlimited matches</li><li>Unlimited messages</li><li>Unlimited app usage</li></ul>
+          <a class="btn btn-ink" href="app.html?plan=labrador">Choose Labrador</a>
+        </article>
+        <article>
+          <div class="plan-dog" data-dog="tank"></div>
+          <h3>Mastiff</h3>
+          <p class="price">$99 <span>per month</span></p>
+          <ul><li>Priority listing</li><li>Unlimited matches</li><li>Unlimited messages</li><li>Unlimited app usage</li></ul>
+          <a class="btn btn-line" href="app.html?plan=mastiff">Choose Mastiff</a>
+        </article>
       </div>
+    </section>
 
+    <section class="faq wrap" id="faq">
+      <h2>Before the first sniff</h2>
+      <div>
+        <details open><summary>How should two dogs meet for the first time?</summary><p>Pick neutral ground, keep both dogs on a loose leash and start by walking in parallel with some distance between them. Let them close the gap at their own pace, and take a break if either one stiffens or hides.</p></details>
+        <details><summary>How is the match score worked out?</summary><p>Size and energy count for 30 points each, shared play styles for 25 and distance for 15. The app shows the breakdown for every dog.</p></details>
+        <details><summary>Where is my dog's profile stored?</summary><p>In your browser, on this device. In this preview nothing is uploaded, and you can erase it all from the profile page.</p></details>
+        <details><summary>Are the dogs in the app real?</summary><p>Not yet. The preview comes with sample dogs who reply automatically, so you can try everything from first swipe to planned playdate.</p></details>
+      </div>
+    </section>
 
+    <section class="cta" id="cta">
+      <div class="wrap">
+        <h2>Find the true love of your dog's life today.</h2>
+        <a class="btn btn-ink btn-big" href="app.html">Create your dog's profile</a>
+      </div>
+      <div id="peek" aria-hidden="true"></div>
+    </section>
+  </main>
 
+  <footer class="foot"><div class="wrap"><a class="brand" href="index.html">TinDog</a><p>© Copyright TinDog</p><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="app.html">Open the app</a></div></footer>
 
-
-  </section>
-
-
-  <!-- Call to Action -->
-
-  <section id="cta">
-
-    <h3 class="last-h3">Find the True Love of Your Dog's Life Today.</h3>
-    <div class="buttons">
-      <button type="button" class="Download-button btn btn-dark btn-lg"><i class="fa-brands fa-apple"></i> Download</button>
-      <button type="button" class="Download-button btn btn-light btn-lg"><i class="fa-brands fa-google-play"></i> Download</button>
-    </div>
-
-  </section>
-
-
-  <!-- Footer -->
-
-  <footer id="footer">
-
-    <div class="footer-icons">
-      <i class="social-icons fa-brands fa-twitter"></i>
-      <i class="social-icons fa-brands fa-facebook"></i>
-      <i class="social-icons fa-brands fa-instagram"></i>
-      <i class="social-icons fa-solid fa-envelope"></i>
-    </div>
-
-    <p>© Copyright TinDog</p>
-
-  </footer>
-
-
+  <script src="js/dogs.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/landing.js"></script>
 </body>
-
 </html>
